@@ -1,0 +1,18 @@
+name: newglobe
+version: 1.0.0
+config-version: 2
+
+profile: newglobe_bigquery
+
+model-paths: ["models"]
+target-path: "target"
+clean-targets: ["target", "dbt_packages"]
+
+models:
+  newglobe:
+    stg:
+      +schema: stg       # dataset "stg"
+      +materialized: view
+    dm:
+      +schema: dm        # dataset "dm"
+      +materialized: table

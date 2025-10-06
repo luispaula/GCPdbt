@@ -1,0 +1,14 @@
+version: 2
+models:
+  - name: stg_pupils
+    columns:
+      - name: PupilID      # BK
+        tests: [not_null]
+      - name: dt
+        tests: [not_null]
+  - name: stg_attendance
+    columns:
+      - name: PupilID
+        tests: [not_null]
+      - name: AttendanceDate
+        tests: [not_null]

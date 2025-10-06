@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: newglobe-pipeline
+    schema: raw
+    tables:
+      - name: pupils_parquet_ext 
+      - name: attendance_parquet_ext

@@ -1,0 +1,12 @@
+newglobe_bigquery:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: service-account
+      keyfile: /Users/du/Desktop/newGlobeBC/secrets/newglobe-dbt.json  
+      project: newglobe-pipeline
+      schema: scratch
+      location: EU
+      threads: 4
+      priority: interactive
